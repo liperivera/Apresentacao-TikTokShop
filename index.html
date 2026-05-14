@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Igor — TikTok Shop</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+    <link rel="icon" type="image/png" href="assets/favicon/favicon.png">
+    <link rel="apple-touch-icon" href="assets/favicon/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <span class="sidebar-brand-kicker">TikTok Shop</span>
+            <strong>Projeto Igor</strong>
+            <span class="sidebar-brand-meta">Plano de execução</span>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="sidebar-item active" data-target="capa"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/></svg></span><span>Capa</span></li>
+            <li class="sidebar-item" data-target="intro"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6"/><path d="M12 7h.01"/></svg></span><span>Introdução</span></li>
+            <li class="sidebar-item" data-target="setup"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/><path d="M7 4v16"/><path d="M17 4v16"/></svg></span><span>Setup</span></li>
+            <li class="sidebar-item" data-target="produtos"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span><span>Produtos</span></li>
+            <li class="sidebar-item" data-href="produtos.html"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg></span><span>Catálogo</span></li>
+            <li class="sidebar-item" data-target="operacao"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7h7"/><path d="m8 3 4 4-4 4"/><path d="M20 17h-7"/><path d="m16 13 4 4-4 4"/></svg></span><span>Operação</span></li>
+            <li class="sidebar-item" data-target="calculadora"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h2"/><path d="M14 11h2"/><path d="M8 15h2"/><path d="M14 15h2"/></svg></span><span>Calculadora</span></li>
+            <li class="sidebar-item" data-target="investimento"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h13a3 3 0 0 1 3 3v7H6a3 3 0 0 1-3-3Z"/><path d="M19 10h2v7h-2"/><path d="M16 12h.01"/></svg></span><span>Investimento</span></li>
+            <li class="sidebar-item" data-target="gonogo"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5L16 9.5"/></svg></span><span>Go / No-Go</span></li>
+            <li class="sidebar-item" data-target="passos"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19V5"/><path d="m7 6 10 3-10 3"/><path d="M9 19h10"/></svg></span><span>Próximos Passos</span></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section id="capa" class="section-cover">
+            <div class="section-cover-media" aria-hidden="true"></div>
+            <div class="section-cover-content">
+                <p class="eyebrow">TikTok Shop</p>
+                <div class="cover-divider"></div>
+                <h1>PROJETO IGOR</h1>
+                <p class="cover-subtitle">Plano de Execução — TikTok Shop</p>
+                <div class="cover-divider"></div>
+                <p class="caption">Maio 2026</p>
+                <button class="btn-primary cover-cta" onclick="scrollToSection('intro')">Começar apresentação →</button>
+            </div>
+        </section>
+
+        <section id="intro">
+            <h2>Por que TikTok Shop?</h2>
+            <p class="subtitle">O cenário atual do e-commerce</p>
+
+            <div class="alert glass-panel" style="margin-bottom: 36px;">
+                <p style="margin: 0;">Estamos estruturando um e-commerce do zero para iniciar pelo TikTok Shop, com operação, logística, gestão e leitura financeira organizadas desde o começo.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <div class="card-icon">01</div>
+                    <h3>Discovery commerce</h3>
+                    <p class="caption">No TikTok, a venda nasce da descoberta. O vídeo coloca o produto na frente de quem não estava procurando, mas se convence pelo contexto.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">02</div>
+                    <h3>Preço percebido maior</h3>
+                    <p class="caption" style="margin-bottom: 10px;">O mesmo item pode vender melhor do que em marketplaces de guerra de preço porque o vídeo sustenta mais valor percebido.</p>
+                    <span class="badge badge-teal">Shopee R$ 13 → TikTok R$ 22–28</span>
+                </div>
+                <div class="card">
+                    <div class="card-icon">03</div>
+                    <h3>Rede de afiliados integrada</h3>
+                    <p class="caption">Criadores vendem por comissão. Cada afiliado vira canal de aquisição sem custo fixo de mídia antes da venda.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">04</div>
+                    <h3>Barreira de entrada menor</h3>
+                    <p class="caption">Não exige histórico prévio de operação e permite validar oferta, criativo e preço com estrutura relativamente enxuta.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="setup">
+            <h2>O que precisa para começar</h2>
+            <p class="subtitle">Quatro pilares da operação</p>
+
+            <div class="card setup-card" style="margin-bottom: 24px;">
+                <div class="setup-step-header">
+                    <span class="badge badge-teal">Passo 1 — Legal</span>
+                    <h3>Abertura como ME no Simples Nacional</h3>
+                </div>
+                <div class="grid-2 section-split setup-legal-layout">
+                    <div class="setup-copy-block">
+                        <p class="caption"><strong>Por que não MEI:</strong> o teto do MEI é muito baixo para uma operação de e-commerce que pretende testar escala. Abrir já como ME evita migração prematura.</p>
+                        <p class="caption"><strong>Tributação de referência:</strong> 4% sobre o faturamento no início, dentro da lógica que pesquisamos para o projeto.</p>
+                        <ul class="caption bullet-list">
+                            <li>Contador: ~R$ 150–250/mês</li>
+                            <li>Prazo: 5–15 dias úteis</li>
+                            <li><a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/abra-sua-empresa/registro-e-legalizacao-de-empresa" target="_blank" style="color: var(--teal);">gov.br / Redesim</a></li>
+                        </ul>
+                    </div>
+                    <div class="setup-table-wrap">
+                        <table class="compact-table setup-compare-table">
+                            <tr><th></th><th>MEI</th><th>ME</th></tr>
+                            <tr><td>Faturamento</td><td>R$ 6.750/mês</td><td>R$ 30.000/mês</td></tr>
+                            <tr><td>NF-e</td><td>Limitada</td><td>Ilimitada</td></tr>
+                            <tr><td>Escala</td><td>Não</td><td>Sim</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="setup-stack">
+                <div class="card setup-card setup-card-horizontal">
+                    <div class="setup-card-media setup-card-media-logo">
+                        <img src="assets/setup/logo-tiny-2.webp" alt="Logo Tiny ERP" class="setup-logo">
+                    </div>
+                    <div class="setup-card-body">
+                        <div class="setup-step-header">
+                            <span class="badge badge-teal">Passo 2 — Gestão</span>
+                            <h3>Tiny ERP</h3>
+                        </div>
+                        <p class="caption">Centraliza pedidos, estoque, emissão de NF-e e etiquetas. É o ponto de organização entre TikTok Shop e operação física.</p>
+                        <div class="alert alert-warm">
+                            <p style="margin: 0;">Referência mais enxuta para começar: plano <strong>Avance</strong>. Nos cenários, usamos a cobrança anual como base de leitura.</p>
+                        </div>
+                        <div class="tiny-plan-grid">
+                            <div class="tiny-plan-card">
+                                <span class="tiny-plan-name">Avance</span>
+                                <strong>R$ 49/mês</strong>
+                                <span class="caption">ou R$ 59/mês</span>
+                                <span class="caption">Até R$ 81 mil/ano</span>
+                            </div>
+                            <div class="tiny-plan-card">
+                                <span class="tiny-plan-name">Construa</span>
+                                <strong>R$ 119/mês</strong>
+                                <span class="caption">ou R$ 159/mês</span>
+                                <span class="caption">Até R$ 360 mil/ano</span>
+                            </div>
+                            <div class="tiny-plan-card">
+                                <span class="tiny-plan-name">Impulsione</span>
+                                <strong>R$ 259/mês</strong>
+                                <span class="caption">ou R$ 349/mês</span>
+                                <span class="caption">Até R$ 4,8 mi/ano</span>
+                            </div>
+                            <div class="tiny-plan-card">
+                                <span class="tiny-plan-name">Domine</span>
+                                <strong>R$ 639/mês</strong>
+                                <span class="caption">ou R$ 849/mês</span>
+                                <span class="caption">Até R$ 78 mi/ano</span>
+                            </div>
+                        </div>
+                        <div class="tiny-plan-actions">
+                            <a class="btn-secondary" href="https://tiny.com.br/planos" target="_blank" rel="noopener noreferrer">Ver planos do Tiny</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card setup-card">
+                    <div class="setup-step-header">
+                        <span class="badge badge-teal">Passo 3 — Infra</span>
+                        <h3>Impressora térmica de etiquetas</h3>
+                    </div>
+                    <div class="grid-2 section-split setup-infra-layout">
+                        <div class="setup-infra-media">
+                            <img src="assets/setup/impressora-termica.jpg" alt="Impressora térmica de etiquetas" class="setup-figure">
+                        </div>
+                        <div class="setup-copy-block">
+                            <p class="caption">Necessária para imprimir etiquetas de envio sem depender de tinta e improviso operacional.</p>
+                            <table class="compact-table setup-printer-table">
+                                <tr><th>Modelo</th><th>Faixa</th><th>Destaque</th><th>Compra</th></tr>
+                                <tr><td>App Tech T271U</td><td>R$ 440</td><td>Entrada</td><td><a href="https://www.kalunga.com.br/prod/impressora-termica-direta-para-etiquetas-usb-bivolt-branca-monocromatica-t271u-app-tech-cx-1-un/218626" target="_blank">Ver opção</a></td></tr>
+                                <tr><td>Elgin L42 Pro</td><td>R$ 799</td><td>Intermediária</td><td><a href="https://www.pcdistribuidora.com.br/impressoras/impressorastermicas/impressora-termica-elgin-l42-pro" target="_blank">Ver opção</a></td></tr>
+                                <tr><td>Elgin L42-DT</td><td>R$ 979</td><td>Garantia melhor</td><td><a href="https://www.bztech.com.br/elgin/impressora-l42-dt" target="_blank">Ver opção</a></td></tr>
+                                <tr><td>Zebra ZD220</td><td>R$ 1.737</td><td>Padrão profissional</td><td><a href="https://www.automatizando.com.br/impressoras/impressora-de-etiquetas/impressora-termica-de-etiquetas-zebra-zd220-usb-substituta-da-gc420t-2" target="_blank">Ver opção</a></td></tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card setup-card" style="margin-top: 24px;">
+                <div class="setup-step-header">
+                    <span class="badge badge-teal">Passo 4 — Logística</span>
+                    <h3>Ponto de coleta mais próximo</h3>
+                </div>
+                <div class="grid-2 section-split setup-location-layout">
+                    <div class="setup-copy-block">
+                        <p class="caption">A operação evita fila de correio. O fluxo é: pedido no TikTok → Tiny → nota/etiqueta → embalagem → coleta.</p>
+                        <div class="address-stack">
+                            <div>
+                                <span class="caption">Parceiro de apoio</span>
+                                <p>Giga Cartuchos e Toners</p>
+                            </div>
+                            <div>
+                                <span class="caption">Endereço</span>
+                                <p>Rua José Benedetti, 281 - Centro, São Bernardo do Campo - SP, 09770-140</p>
+                            </div>
+                            <div>
+                                <span class="caption">Contato</span>
+                                <p>WhatsApp Business: (11) 4330-5911</p>
+                            </div>
+                            <div>
+                                <span class="caption">Site</span>
+                                <p><a href="https://sites.google.com/view/gigacartuchosetoners/in%C3%ADcio" target="_blank" style="color: var(--teal);">Giga Cartuchos e Toners</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-box">
+                        <div class="location-box-header">
+                            <div>
+                                <strong>Giga Cartuchos e Toners</strong>
+                                <span class="caption">Rua José Benedetti, 281 - Centro<br>São Bernardo do Campo - SP</span>
+                            </div>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Giga+Cartuchos+e+Toners%2C+Rua+Jos%C3%A9+Benedetti%2C+281+-+Centro%2C+S%C3%A3o+Bernardo+do+Campo+-+SP%2C+09770-140" target="_blank" class="map-link">Abrir no mapa</a>
+                        </div>
+                        <div class="map-frame">
+                            <iframe
+                                title="Mapa Giga Cartuchos e Toners"
+                                src="https://www.google.com/maps?q=Giga%20Cartuchos%20e%20Toners%2C%20Rua%20Jos%C3%A9%20Benedetti%2C%20281%20-%20Centro%2C%20S%C3%A3o%20Bernardo%20do%20Campo%20-%20SP%2C%2009770-140&output=embed"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="produtos">
+            <h2>Produtos priorizados para teste</h2>
+            <p class="subtitle">Shortlist para explorar na reunião e puxar direto para a calculadora</p>
+
+            <div class="featured-products-head">
+                <div>
+                    <span class="badge badge-teal">Shortlist atual</span>
+                    <h3>Produtos com melhor leitura inicial de custo x mercado</h3>
+                    <p class="caption">A ideia aqui não é abrir o catálogo inteiro na reunião. É mostrar os produtos que já fazem mais sentido agora, comparar rápido e testar hipóteses direto na calculadora principal.</p>
+                </div>
+                <a class="btn-secondary" href="produtos.html">Ver catálogo completo</a>
+            </div>
+
+            <div id="featured-products-grid" class="featured-products-grid"></div>
+
+            <div class="summary-strip">
+                <div class="summary-card">
+                    <span class="summary-label">Produtos mapeados</span>
+                    <strong id="home-total-count">95</strong>
+                    <p class="caption">Catálogo completo consolidado a partir da planilha unificada.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Eletrônicos</span>
+                    <strong id="home-electronics-count">75</strong>
+                    <p class="caption">Base principal do projeto, com imagens e custo por caixa.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Casa e decoração</span>
+                    <strong id="home-house-count">20</strong>
+                    <p class="caption">Shortlist validada com bom potencial visual para teste.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Selecionados agora</span>
+                    <strong id="home-featured-count">0</strong>
+                    <p class="caption">Itens puxados para a reunião e para a calculadora principal.</p>
+                </div>
+            </div>
+
+            <div class="card catalog-preview-card">
+                <div class="catalog-preview-copy">
+                    <span class="badge badge-teal">Catálogo separado</span>
+                    <h3>Todos os produtos agora ficam em uma aba própria</h3>
+                    <p class="caption">A apresentação principal continua enxuta, e o catálogo completo passa a viver em uma área separada com filtros, busca e leitura por custo, caixa master e prioridade.</p>
+                </div>
+                <div class="catalog-preview-actions">
+                    <a class="btn-primary" href="produtos.html">Abrir catálogo completo →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="operacao">
+            <h2>Como funciona a operação</h2>
+            <p class="subtitle">Fluxo, afiliados e padronização</p>
+
+            <div class="timeline">
+                <div class="timeline-step"><div class="timeline-icon">01</div>TikTok</div>
+                <div class="timeline-step"><div class="timeline-icon">02</div>Compra</div>
+                <div class="timeline-step"><div class="timeline-icon">03</div>Tiny</div>
+                <div class="timeline-step"><div class="timeline-icon">04</div>NF-e</div>
+                <div class="timeline-step"><div class="timeline-icon">05</div>Embala</div>
+                <div class="timeline-step"><div class="timeline-icon">06</div>Coleta</div>
+                <div class="timeline-step"><div class="timeline-icon">07</div>Entrega</div>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>Como os afiliados entram</h3>
+                    <p class="caption">Criadores fazem vídeos demonstrando o produto e recebem comissão por venda. O ganho é escala sem custo fixo por conteúdo antes da conversão.</p>
+                    <ul class="caption bullet-list">
+                        <li>Define a comissão de referência</li>
+                        <li>Ativa criadores alinhados com o tipo de produto</li>
+                        <li>Usa conteúdo como máquina de aquisição</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Embalagem e identidade</h3>
+                    <p class="caption">Mesmo numa operação enxuta, a experiência precisa parecer organizada. Isso reduz ruído, aumenta confiança e ajuda recompra.</p>
+                    <ul class="caption bullet-list">
+                        <li>Caixa ou envelope adequado</li>
+                        <li>Adesivo ou assinatura simples da loja</li>
+                        <li>Etiqueta J&amp;T com impressão térmica</li>
+                        <li>Cupom ou mensagem para recompra</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="calculadora">
+            <h2>Calculadora Financeira</h2>
+            <p class="subtitle">Cenário mensal de validação</p>
+
+            <div class="card">
+                <div class="calc-header">
+                    <div>
+                        <h3>Cenário mensal de operação</h3>
+                        <p class="caption">A leitura agora parte da lógica da calculadora de margem: primeiro entender o lucro por venda, depois projetar o resultado mensal conforme o volume de vendas.</p>
+                        <div id="calc2-selected-product" class="meta-pill calc-selected-product" hidden></div>
+                    </div>
+                    <div class="calc-note">
+                        <strong>Regra da conta</strong>
+                        <span class="caption" id="c2-total-rate-note">Preço de venda - (produto + embalagem + frete + CPA) - taxas sobre a venda</span>
+                    </div>
+                </div>
+
+                <div class="calc-controls">
+                    <div class="control-card">
+                        <label class="caption" for="calc2-ticket">Preço de venda / preço testado</label>
+                        <input type="number" id="calc2-ticket" value="49" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-custo">Custo do produto</label>
+                        <input type="number" id="calc2-custo" value="10" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-packaging">Embalagem média por pedido</label>
+                        <input type="number" id="calc2-packaging" value="2" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-freight">Frete médio por pedido</label>
+                        <input type="number" id="calc2-freight" value="8" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-cpa">CPA</label>
+                        <input type="number" id="calc2-cpa" value="20" oninput="updateCalc2()">
+                        <p class="caption control-footnote">Custo de aquisição por pedido. Aqui ele fica livre para hipótese.</p>
+                    </div>
+                </div>
+
+                <div class="calc-controls calc-controls-quad" style="margin-top: 4px;">
+                    <div class="control-card">
+                        <label class="caption" for="calc2-rate-tiktok">Comissão TikTok Shop (%)</label>
+                        <input type="number" id="calc2-rate-tiktok" value="5" min="0" step="0.1" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-rate-payment">Taxa de pagamento (%)</label>
+                        <input type="number" id="calc2-rate-payment" value="3" min="0" step="0.1" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-rate-affiliate">Comissão de afiliado (%)</label>
+                        <input type="number" id="calc2-rate-affiliate" value="12" min="0" step="0.1" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-target-margin">Margem desejada (%)</label>
+                        <input type="number" id="calc2-target-margin" value="10" min="0" step="0.1" oninput="updateCalc2()">
+                    </div>
+                </div>
+
+                <div class="summary-strip calc-summary-strip" style="margin-top: 22px;">
+                    <div class="summary-card">
+                        <span class="summary-label">Custo direto por venda</span>
+                        <strong id="c2-direct-unit">—</strong>
+                        <p class="caption">Produto + embalagem + frete + CPA.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Taxa sobre a venda</span>
+                        <strong id="c2-fee-unit">—</strong>
+                        <p class="caption">TikTok + pagamento + afiliado.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Lucro líquido por venda</span>
+                        <strong id="c2-profit-unit">—</strong>
+                        <p class="caption">Resultado unitário no preço testado.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Margem real</span>
+                        <strong id="c2-margin-real">—</strong>
+                        <p class="caption">Lucro líquido ÷ preço de venda.</p>
+                    </div>
+                    <div class="summary-card summary-card-accent">
+                        <span class="summary-label">Preço mínimo recomendado</span>
+                        <strong id="c2-recommended-price">—</strong>
+                        <p class="caption" id="c2-recommended-note">Com base na margem desejada.</p>
+                    </div>
+                </div>
+
+                <div class="calc-controls calc-controls-secondary" style="margin-top: 4px;">
+                    <div class="control-card">
+                        <label class="caption" for="calc2-vendas-p">Vendas cenário pessimista</label>
+                        <input type="number" id="calc2-vendas-p" value="14" min="0" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-vendas-b">Vendas cenário base</label>
+                        <input type="number" id="calc2-vendas-b" value="20" min="0" oninput="updateCalc2()">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="calc2-vendas-o">Vendas cenário otimista</label>
+                        <input type="number" id="calc2-vendas-o" value="33" min="0" oninput="updateCalc2()">
+                    </div>
+                </div>
+
+                <table style="margin-top: 28px; font-size: 13px;">
+                    <tr><th></th><th>Pessimista</th><th>Base</th><th>Otimista</th></tr>
+                    <tr><td class="caption">Vendas simuladas</td><td id="t-v-p">—</td><td id="t-v-b">—</td><td id="t-v-o">—</td></tr>
+                    <tr><td class="caption">Preço testado</td><td id="t-price-p">—</td><td id="t-price-b">—</td><td id="t-price-o">—</td></tr>
+                    <tr class="table-strong">
+                        <td>
+                            <span>Faturamento bruto</span>
+                        </td>
+                        <td id="t-fat-p">—</td><td id="t-fat-b">—</td><td id="t-fat-o">—</td>
+                    </tr>
+                    <tr class="table-strong table-divider">
+                        <td>
+                            <div class="table-group-heading">
+                                <span>Custos diretos</span>
+                                <button type="button" class="table-toggle" data-group="direct" aria-expanded="false" onclick="toggleCalcGroup('direct', this)">Mostrar detalhes</button>
+                            </div>
+                        </td>
+                        <td id="t-direct-p">—</td><td id="t-direct-b">—</td><td id="t-direct-o">—</td>
+                    </tr>
+                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Custo dos produtos</td><td id="t-cp-p">—</td><td id="t-cp-b">—</td><td id="t-cp-o">—</td></tr>
+                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Embalagem (<span id="c2-pack-label">R$ 2,00</span>/un)</td><td id="t-emb-p">—</td><td id="t-emb-b">—</td><td id="t-emb-o">—</td></tr>
+                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Frete</td><td id="t-freight-p">—</td><td id="t-freight-b">—</td><td id="t-freight-o">—</td></tr>
+                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) CPA</td><td id="t-cpa-p">—</td><td id="t-cpa-b">—</td><td id="t-cpa-o">—</td></tr>
+                    <tr class="table-strong table-divider">
+                        <td>
+                            <div class="table-group-heading">
+                                <span>Taxas sobre venda</span>
+                                <button type="button" class="table-toggle" data-group="fees" aria-expanded="false" onclick="toggleCalcGroup('fees', this)">Mostrar detalhes</button>
+                            </div>
+                        </td>
+                        <td id="t-fees-p">—</td><td id="t-fees-b">—</td><td id="t-fees-o">—</td>
+                    </tr>
+                    <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Comissão TikTok Shop (<span id="c2-tiktok-label">5%</span>)</td><td id="t-tiktok-p">—</td><td id="t-tiktok-b">—</td><td id="t-tiktok-o">—</td></tr>
+                    <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Taxa de pagamento (<span id="c2-payment-label">3%</span>)</td><td id="t-payment-p">—</td><td id="t-payment-b">—</td><td id="t-payment-o">—</td></tr>
+                    <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Comissão de afiliado (<span id="c2-affiliate-label">12%</span>)</td><td id="t-aff-p">—</td><td id="t-aff-b">—</td><td id="t-aff-o">—</td></tr>
+                    <tr class="table-strong table-divider">
+                        <td>Lucro líquido dos produtos</td>
+                        <td id="t-product-profit-p">—</td><td id="t-product-profit-b">—</td><td id="t-product-profit-o">—</td>
+                    </tr>
+                    <tr class="table-strong table-result"><td>Resultado do mês</td><td id="t-r-p">—</td><td id="t-r-b">—</td><td id="t-r-o">—</td></tr>
+                </table>
+
+                <div class="alert" style="margin-top: 18px;">
+                    <p style="margin: 0;">Mês 1 não é mês de conforto. É mês de validação, leitura de CPA e decisão sobre o que merece capital de escala.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="investimento">
+            <h2>Leitura do investimento</h2>
+            <p class="subtitle">Separando base obrigatória, estoque e operação opcional</p>
+
+            <div class="summary-strip investment-summary-strip">
+                <div class="summary-card summary-card-accent">
+                    <span class="summary-label">Saldo implantação</span>
+                    <strong>R$ 3.800</strong>
+                    <p class="caption">Parcela restante da implantação já acordada.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Infra + abertura</span>
+                    <strong>~R$ 790</strong>
+                    <p class="caption">Contador de abertura, lote inicial de embalagem e impressora de entrada.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Tráfego inicial</span>
+                    <strong>~R$ 1.000</strong>
+                    <p class="caption">Faixa mínima recomendada para ler o canal no mês 1.</p>
+                </div>
+                <div class="summary-card summary-card-soft">
+                    <span class="summary-label">Custo fixo mensal base</span>
+                    <strong>R$ 249</strong>
+                    <p class="caption">Tiny + contador. Recorrente operacional fica como camada opcional, fora desta leitura-base.</p>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <span class="badge badge-teal">Base obrigatória</span>
+                    <h3>Quanto precisa para destravar o projeto</h3>
+                    <table>
+                        <tr><td>Parcela restante da implantação</td><td>R$ 3.800,00</td></tr>
+                        <tr><td>Impressora térmica (entrada)</td><td>R$ 440,00</td></tr>
+                        <tr><td>Embalagens lote 1</td><td>~ R$ 150,00</td></tr>
+                        <tr><td>Contador / abertura</td><td>~ R$ 200,00</td></tr>
+                        <tr><td>Tráfego mínimo para validação</td><td>~ R$ 1.000,00</td></tr>
+                        <tr class="table-strong table-result"><td>Base para começar</td><td>R$ 5.590,00</td></tr>
+                    </table>
+                    <p class="caption" style="margin-top: 14px;">Projeto total contratado: R$ 7.400. Para a decisão de entrada, o que pesa aqui é o saldo da implantação somado à estrutura mínima de validação.</p>
+                </div>
+
+                <div class="card">
+                    <span class="badge badge-teal">Caixa para produto</span>
+                    <h3>Quanto sobra para estoque inicial</h3>
+                    <p class="caption">Depois da base obrigatória, o ponto central vira quantas caixas master fazem sentido no início. É aqui que o caixa do Igor define o go ou no-go.</p>
+                    <table>
+                        <tr><td>Entrada enxuta</td><td>1–2 caixas leves</td><td>~ R$ 1.000 a R$ 2.000</td></tr>
+                        <tr><td>Mix equilibrado</td><td>3–5 caixas variadas</td><td>~ R$ 3.000 a R$ 5.000</td></tr>
+                        <tr><td>Operação mais forte</td><td>Mix amplo + itens premium</td><td>R$ 6.000+</td></tr>
+                    </table>
+                    <p class="caption" style="margin-top: 14px;">Smartwatch e microfone puxam capital para cima porque exigem caixas master grandes. Produtos leves ajudam a começar sem travar tanto caixa.</p>
+                </div>
+            </div>
+
+            <div class="investment-option-grid">
+                <div class="card investment-option-card">
+                    <span class="badge badge-green">Opção 1</span>
+                    <h3>Sem recorrente operacional</h3>
+                    <div class="investment-option-total">~ R$ 249/mês fixos + tráfego</div>
+                    <ul class="caption bullet-list">
+                        <li>Fica mais leve para o caixa no começo</li>
+                        <li>Igor assume a rotina operacional do dia a dia</li>
+                        <li>Boa opção se o foco for validar produto sem pressionar tanto recorrência</li>
+                    </ul>
+                </div>
+                <div class="card investment-option-card">
+                    <span class="badge badge-teal">Opção 2</span>
+                    <h3>Com recorrente operacional</h3>
+                    <div class="investment-option-total">~ R$ 3.749/mês fixos + tráfego</div>
+                    <ul class="caption bullet-list">
+                        <li>Vocês entram com a gestão e execução operacional</li>
+                        <li>Reduz carga operacional para o Igor no dia a dia</li>
+                        <li>Exige mais capacidade de sustentação no primeiro ciclo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card investment-decision-card" style="margin-top: 24px;">
+                <h3>Leitura mais clara para a reunião</h3>
+                <p class="caption">A conversa com o Igor pode seguir nessa ordem: primeiro validar se ele consegue cobrir a base de entrada, depois entender quanto sobra para estoque e, por último, decidir se esse recorrente operacional entra agora ou fica fora do início.</p>
+            </div>
+        </section>
+
+        <section id="gonogo">
+            <h2>Quanto tem disponível para começar?</h2>
+            <p class="subtitle">Diagnóstico automático com base no caixa informado</p>
+
+            <div class="card gonogo-input-card">
+                <div class="gonogo-input-grid">
+                    <div class="control-card">
+                        <label class="caption" for="capital-available">Capital disponível agora</label>
+                        <input type="number" id="capital-available" min="0" step="100" placeholder="Ex.: 10000">
+                    </div>
+                </div>
+                <div class="gonogo-action-row">
+                    <button type="button" class="btn-primary" onclick="analyzeCapital()">Enviar valor</button>
+                </div>
+                <p class="caption" style="margin-top: 14px; margin-bottom: 0;">Leitura usada no diagnóstico: saldo da implantação + abertura enxuta + tráfego mínimo do mês 1. Sustentação mensal de referência: <strong>R$ 249</strong> fixos antes do tráfego variável.</p>
+            </div>
+
+            <div id="gonogo-result" class="card">
+                <div class="summary-strip gonogo-summary-strip">
+                    <div class="summary-card">
+                        <span class="summary-label">Capital informado</span>
+                        <strong id="gonogo-capital">—</strong>
+                        <p class="caption">Valor total que pode entrar no projeto agora.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Compromisso inicial</span>
+                        <strong>R$ 5.590</strong>
+                        <p class="caption">Implantação restante + abertura + tráfego mínimo.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Caixa livre para estoque</span>
+                        <strong id="gonogo-stock-room">—</strong>
+                        <p class="caption">Sobra estimada para montar o mix inicial.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Leitura final</span>
+                        <strong id="gonogo-readiness">—</strong>
+                        <p class="caption">Diagnóstico objetivo para a decisão de entrada.</p>
+                    </div>
+                </div>
+                <div id="gonogo-content"></div>
+            </div>
+        </section>
+
+        <section id="passos">
+            <div style="
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                margin-bottom: 12px;
+            ">
+                <div style="width:3px; height:16px; background:var(--teal); border-radius:2px;"></div>
+                <span style="font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.1em; color:var(--teal);">SEÇÃO 08</span>
+            </div>
+            <h2>O que acontece agora</h2>
+            <p class="subtitle">Checklist de execução</p>
+
+            <p class="caption" style="margin-bottom: 18px;"><span id="check-count" class="text-teal">0</span> de 14 concluídos</p>
+
+            <div class="check-grid">
+                <div class="checklist-container">
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Definir capital disponível para o início</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Definir nome + logo da empresa</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Abrir CNPJ como ME</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Contratar contador</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Adquirir Tiny ERP</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Adquirir impressora térmica</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Comprar estoque inicial</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Criar conta TikTok Shop</div>
+                </div>
+                <div class="checklist-container">
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Integrar Tiny ERP com TikTok Shop</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Embalar e fotografar produtos</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Gravar primeiros vídeos por produto</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Ativar primeiros afiliados</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Lançar loja e primeiros produtos</div>
+                    <div class="checklist-item" onclick="toggleCheck(this)"><div class="checkbox"></div> Monitorar CPA e produto campeão</div>
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <p class="caption">Projeto Igor — E-commerce &amp; TikTok Shop</p>
+                <p class="caption">Maio 2026</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/featured-products-data.js"></script>
+    <script src="js/catalog-data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

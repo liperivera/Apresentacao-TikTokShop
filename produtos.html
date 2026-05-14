@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Produtos — Projeto Igor</title>
+    <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+    <link rel="icon" type="image/png" href="assets/favicon/favicon.png">
+    <link rel="apple-touch-icon" href="assets/favicon/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="catalog-page">
+
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <span class="sidebar-brand-kicker">Projeto Igor</span>
+            <strong>Catálogo</strong>
+            <span class="sidebar-brand-meta">Base completa de produtos</span>
+        </div>
+        <ul class="sidebar-menu">
+            <li class="sidebar-item active" data-target="catalogo-topo"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3 8 9-5 9 5-9 5-9-5Z"/><path d="M3 8v8l9 5 9-5V8"/></svg></span><span>Catálogo</span></li>
+            <li class="sidebar-item" data-target="catalogo-filtros"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/></svg></span><span>Filtros</span></li>
+            <li class="sidebar-item" data-target="catalogo-calculadora"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8"/><path d="M8 11h2"/><path d="M14 11h2"/><path d="M8 15h2"/><path d="M14 15h2"/></svg></span><span>Preço</span></li>
+            <li class="sidebar-item" data-target="catalogo-lista"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h12"/><path d="M8 12h12"/><path d="M8 18h12"/><path d="M4 6h.01"/><path d="M4 12h.01"/><path d="M4 18h.01"/></svg></span><span>Lista</span></li>
+            <li class="sidebar-item" data-href="index.html"><span class="sidebar-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9 20v-5h6v5"/></svg></span><span>Apresentação</span></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <section id="catalogo-topo" class="catalog-hero-section">
+            <div class="catalog-hero-head">
+                <div>
+                    <p class="eyebrow">Projeto Igor</p>
+                    <h1>Catálogo de Produtos</h1>
+                    <p class="cover-subtitle">Base completa separada da apresentação principal</p>
+                </div>
+                <a class="btn-secondary" href="index.html">Voltar para apresentação</a>
+            </div>
+
+            <div class="card catalog-hero-card">
+                <p class="caption">Aqui ficam todos os produtos da base consolidada de hoje, com imagem, leitura de custo, caixa master e filtros para navegar sem poluir a apresentação principal.</p>
+            </div>
+
+            <div class="summary-strip catalog-summary-strip">
+                <div class="summary-card">
+                    <span class="summary-label">Total de itens</span>
+                    <strong id="catalog-total-count">0</strong>
+                    <p class="caption">Catálogo completo consolidado.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Eletrônicos</span>
+                    <strong id="catalog-electronics-count">0</strong>
+                    <p class="caption">Frente principal do projeto.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Casa e decoração</span>
+                    <strong id="catalog-house-count">0</strong>
+                    <p class="caption">Frente complementar validada.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Com custo fechado</span>
+                    <strong id="catalog-with-cost-count">0</strong>
+                    <p class="caption">Itens que já podem entrar em conta de margem.</p>
+                </div>
+                <div class="summary-card">
+                    <span class="summary-label">Pendentes</span>
+                    <strong id="catalog-pending-count">0</strong>
+                    <p class="caption">Dependem de cotação para entrar no plano.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo-filtros">
+            <h2>Filtros do catálogo</h2>
+            <p class="subtitle">Buscar, comparar e cortar a base por leitura prática</p>
+
+            <div class="card">
+                <div class="catalog-filter-grid">
+                    <div class="control-card">
+                        <label class="caption" for="filter-search">Busca</label>
+                        <input id="filter-search" type="text" placeholder="Produto, variação, código ou categoria">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="filter-niche">Nicho</label>
+                        <select id="filter-niche">
+                            <option value="all">Todos</option>
+                        </select>
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="filter-category">Categoria / tese</label>
+                        <select id="filter-category">
+                            <option value="all">Todas</option>
+                        </select>
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="filter-status">Leitura</label>
+                        <select id="filter-status">
+                            <option value="all">Todas</option>
+                        </select>
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="filter-availability">Custo</label>
+                        <select id="filter-availability">
+                            <option value="all">Todos</option>
+                            <option value="with-cost">Com custo fechado</option>
+                            <option value="pending">Cotação pendente</option>
+                        </select>
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="filter-box-band">Faixa de caixa master</label>
+                        <select id="filter-box-band">
+                            <option value="all">Todas</option>
+                            <option value="light">Até R$ 300</option>
+                            <option value="mid">R$ 301 a R$ 1.000</option>
+                            <option value="high">Acima de R$ 1.000</option>
+                            <option value="pending">A confirmar</option>
+                        </select>
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="filter-sort">Ordenar por</label>
+                        <select id="filter-sort">
+                            <option value="alpha">Nome (A-Z)</option>
+                            <option value="unit-asc">Menor custo unitário</option>
+                            <option value="box-asc">Menor custo de caixa</option>
+                            <option value="box-desc">Maior custo de caixa</option>
+                            <option value="orders-desc">Maior demanda observada</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="catalog-filter-actions">
+                    <div id="catalog-active-filters" class="active-filter-list"></div>
+                    <button id="catalog-reset" type="button" class="btn-secondary">Limpar filtros</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo-calculadora">
+            <h2>Calculadora de preço por produto</h2>
+            <p class="subtitle">Seleciona um item do catálogo e simula o preço ideal</p>
+
+            <div class="card catalog-pricing-card">
+                <div class="catalog-pricing-head">
+                    <div>
+                        <span class="badge badge-teal">Laboratório de preço</span>
+                        <h3 id="pricing-product-title">Selecione um produto do catálogo</h3>
+                        <p class="caption" id="pricing-product-meta">Use o botão “Usar na calculadora” em qualquer card para trazer o item para cá.</p>
+                    </div>
+                    <div class="catalog-inline-meta">
+                        <span id="pricing-product-code" class="meta-pill">Ref. —</span>
+                        <span id="pricing-product-box" class="meta-pill">Caixa —</span>
+                    </div>
+                </div>
+
+                <div class="catalog-pricing-grid">
+                    <div class="control-card control-card-readonly">
+                        <label class="caption">Custo unitário</label>
+                        <div id="pricing-unit-cost" class="control-highlight">A confirmar</div>
+                    </div>
+                    <div class="control-card control-card-readonly">
+                        <label class="caption">Custo caixa master</label>
+                        <div id="pricing-box-cost" class="control-highlight">A confirmar</div>
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="pricing-sale-price">Preço de venda</label>
+                        <input id="pricing-sale-price" type="number" min="0" step="0.01">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="pricing-packaging">Embalagem estimada</label>
+                        <input id="pricing-packaging" type="number" min="0" step="0.01" value="2">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="pricing-fee-rate">Taxa total do canal (%)</label>
+                        <input id="pricing-fee-rate" type="number" min="0" step="0.1" value="32">
+                    </div>
+                    <div class="control-card">
+                        <label class="caption" for="pricing-target-margin">Meta de margem (%)</label>
+                        <input id="pricing-target-margin" type="number" min="0" step="0.1" value="20">
+                    </div>
+                </div>
+
+                <div class="summary-strip catalog-pricing-summary">
+                    <div class="summary-card">
+                        <span class="summary-label">Margem líquida / un</span>
+                        <strong id="pricing-margin-value">—</strong>
+                        <p class="caption">Resultado líquido por unidade no preço simulado.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Margem líquida %</span>
+                        <strong id="pricing-margin-pct">—</strong>
+                        <p class="caption">Margem proporcional sobre o preço de venda.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Preço de equilíbrio</span>
+                        <strong id="pricing-break-even">—</strong>
+                        <p class="caption">Valor mínimo para não vender no prejuízo.</p>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Preço sugerido</span>
+                        <strong id="pricing-target-price">—</strong>
+                        <p class="caption">Preço estimado para bater a meta de margem.</p>
+                    </div>
+                </div>
+
+                <div id="pricing-note" class="alert">
+                    <p style="margin: 0;">A conta considera custo do produto + embalagem + taxa total do canal. Para produtos sem custo fechado, a simulação fica bloqueada.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="catalogo-lista">
+            <div class="catalog-results-head">
+                <div>
+                    <h2>Lista completa de produtos</h2>
+                    <p class="subtitle">Visual pensada para navegação e comparação rápida</p>
+                </div>
+                <div class="catalog-results-meta">
+                    <span class="meta-pill"><span id="catalog-results-count">0</span>&nbsp;resultados</span>
+                    <span class="meta-pill">Taxa de referência: 32%</span>
+                </div>
+            </div>
+
+            <div id="catalog-empty-state" class="card catalog-empty-state" hidden>
+                <h3>Nenhum produto encontrado</h3>
+                <p class="caption">Tenta limpar um filtro ou buscar com um termo mais amplo.</p>
+            </div>
+
+            <div id="catalog-grid" class="catalog-grid"></div>
+        </section>
+    </main>
+
+    <script src="js/featured-products-data.js"></script>
+    <script src="js/catalog-data.js"></script>
+    <script src="js/catalog.js"></script>
+</body>
+</html>
