@@ -36,7 +36,10 @@ catalogSections.forEach((section) => catalogObserver.observe(section));
 catalogNavItems.forEach((item) => {
     item.addEventListener('click', () => {
         const href = item.dataset.href;
+        const isMobileNav = window.innerWidth < 768;
+
         if (href) {
+            if (isMobileNav) closeCatalogMobileMenu();
             window.location.href = href;
             return;
         }
@@ -47,15 +50,30 @@ catalogNavItems.forEach((item) => {
         const element = document.getElementById(target);
         if (!element) return;
 
-        const isMobileNav = window.innerWidth <= 960;
-        const offset = isMobileNav ? 76 : 16;
+        const offset = isMobileNav ? 72 : 16;
 
         window.scrollTo({
             top: element.offsetTop - offset,
             behavior: 'smooth'
         });
+
+        if (isMobileNav) {
+            closeCatalogMobileMenu();
+        }
     });
 });
+
+function closeCatalogMobileMenu() {
+    document.querySelector('.sidebar')?.classList.remove('mobile-open');
+    document.querySelector('.mobile-overlay')?.classList.remove('visible');
+    document.body.classList.remove('menu-open');
+}
+
+function toggleMobileMenu() {
+    document.querySelector('.sidebar')?.classList.toggle('mobile-open');
+    document.querySelector('.mobile-overlay')?.classList.toggle('visible');
+    document.body.classList.toggle('menu-open');
+}
 
 function normalizeText(value) {
     return (value || '')
@@ -530,4 +548,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     updatePricingCalculator();
     renderCatalog();
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 768) {
+            closeCatalogMobileMenu();
+        }
+    });
 });

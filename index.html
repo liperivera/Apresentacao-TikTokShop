@@ -10,6 +10,10 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <button class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+    </button>
+    <div class="mobile-overlay" onclick="toggleMobileMenu()"></div>
 
     <nav class="sidebar">
         <div class="sidebar-brand">
@@ -94,16 +98,18 @@
                         <ul class="caption bullet-list">
                             <li>Contador: ~R$ 150–250/mês</li>
                             <li>Prazo: 5–15 dias úteis</li>
-                            <li><a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/abra-sua-empresa/registro-e-legalizacao-de-empresa" target="_blank" style="color: var(--teal);">gov.br / Redesim</a></li>
+                            <li><a href="https://www.gov.br/empresas-e-negocios/pt-br/drei/orientacoes-de-abertura/quero-registrar-minha-empresa" target="_blank" style="color: var(--teal);">gov.br / Quero registrar minha empresa</a></li>
                         </ul>
                     </div>
                     <div class="setup-table-wrap">
-                        <table class="compact-table setup-compare-table">
-                            <tr><th></th><th>MEI</th><th>ME</th></tr>
-                            <tr><td>Faturamento</td><td>R$ 6.750/mês</td><td>R$ 30.000/mês</td></tr>
-                            <tr><td>NF-e</td><td>Limitada</td><td>Ilimitada</td></tr>
-                            <tr><td>Escala</td><td>Não</td><td>Sim</td></tr>
-                        </table>
+                        <div class="table-wrapper">
+                            <table class="compact-table setup-compare-table">
+                                <tr><th></th><th>MEI</th><th>ME</th></tr>
+                                <tr><td>Faturamento</td><td>R$ 6.750/mês</td><td>R$ 30.000/mês</td></tr>
+                                <tr><td>NF-e</td><td>Limitada</td><td>Ilimitada</td></tr>
+                                <tr><td>Escala</td><td>Não</td><td>Sim</td></tr>
+                            </table>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -165,13 +171,15 @@
                         </div>
                         <div class="setup-copy-block">
                             <p class="caption">Necessária para imprimir etiquetas de envio sem depender de tinta e improviso operacional.</p>
-                            <table class="compact-table setup-printer-table">
-                                <tr><th>Modelo</th><th>Faixa</th><th>Destaque</th><th>Compra</th></tr>
-                                <tr><td>App Tech T271U</td><td>R$ 440</td><td>Entrada</td><td><a href="https://www.kalunga.com.br/prod/impressora-termica-direta-para-etiquetas-usb-bivolt-branca-monocromatica-t271u-app-tech-cx-1-un/218626" target="_blank">Ver opção</a></td></tr>
-                                <tr><td>Elgin L42 Pro</td><td>R$ 799</td><td>Intermediária</td><td><a href="https://www.pcdistribuidora.com.br/impressoras/impressorastermicas/impressora-termica-elgin-l42-pro" target="_blank">Ver opção</a></td></tr>
-                                <tr><td>Elgin L42-DT</td><td>R$ 979</td><td>Garantia melhor</td><td><a href="https://www.bztech.com.br/elgin/impressora-l42-dt" target="_blank">Ver opção</a></td></tr>
-                                <tr><td>Zebra ZD220</td><td>R$ 1.737</td><td>Padrão profissional</td><td><a href="https://www.automatizando.com.br/impressoras/impressora-de-etiquetas/impressora-termica-de-etiquetas-zebra-zd220-usb-substituta-da-gc420t-2" target="_blank">Ver opção</a></td></tr>
-                            </table>
+                            <div class="table-wrapper">
+                                <table class="compact-table setup-printer-table">
+                                    <tr><th>Modelo</th><th>Faixa</th><th>Destaque</th><th>Compra</th></tr>
+                                    <tr><td>App Tech T271U</td><td>R$ 440</td><td>Entrada</td><td><a href="https://www.kalunga.com.br/prod/impressora-termica-direta-para-etiquetas-usb-bivolt-branca-monocromatica-t271u-app-tech-cx-1-un/218626" target="_blank">Ver opção</a></td></tr>
+                                    <tr><td>Elgin L42 Pro</td><td>R$ 799</td><td>Intermediária</td><td><a href="https://www.pcdistribuidora.com.br/impressoras/impressorastermicas/impressora-termica-elgin-l42-pro" target="_blank">Ver opção</a></td></tr>
+                                    <tr><td>Elgin L42-DT</td><td>R$ 979</td><td>Garantia melhor</td><td><a href="https://www.bztech.com.br/elgin/impressora-l42-dt" target="_blank">Ver opção</a></td></tr>
+                                    <tr><td>Zebra ZD220</td><td>R$ 1.737</td><td>Padrão profissional</td><td><a href="https://www.automatizando.com.br/impressoras/impressora-de-etiquetas/impressora-termica-de-etiquetas-zebra-zd220-usb-substituta-da-gc420t-2" target="_blank">Ver opção</a></td></tr>
+                                </table>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -415,47 +423,49 @@
                     </div>
                 </div>
 
-                <table style="margin-top: 28px; font-size: 13px;">
-                    <tr><th></th><th>Pessimista</th><th>Base</th><th>Otimista</th></tr>
-                    <tr><td class="caption">Vendas simuladas</td><td id="t-v-p">—</td><td id="t-v-b">—</td><td id="t-v-o">—</td></tr>
-                    <tr><td class="caption">Preço testado</td><td id="t-price-p">—</td><td id="t-price-b">—</td><td id="t-price-o">—</td></tr>
-                    <tr class="table-strong">
-                        <td>
-                            <span>Faturamento bruto</span>
-                        </td>
-                        <td id="t-fat-p">—</td><td id="t-fat-b">—</td><td id="t-fat-o">—</td>
-                    </tr>
-                    <tr class="table-strong table-divider">
-                        <td>
-                            <div class="table-group-heading">
-                                <span>Custos diretos</span>
-                                <button type="button" class="table-toggle" data-group="direct" aria-expanded="false" onclick="toggleCalcGroup('direct', this)">Mostrar detalhes</button>
-                            </div>
-                        </td>
-                        <td id="t-direct-p">—</td><td id="t-direct-b">—</td><td id="t-direct-o">—</td>
-                    </tr>
-                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Custo dos produtos</td><td id="t-cp-p">—</td><td id="t-cp-b">—</td><td id="t-cp-o">—</td></tr>
-                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Embalagem (<span id="c2-pack-label">R$ 2,00</span>/un)</td><td id="t-emb-p">—</td><td id="t-emb-b">—</td><td id="t-emb-o">—</td></tr>
-                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Frete</td><td id="t-freight-p">—</td><td id="t-freight-b">—</td><td id="t-freight-o">—</td></tr>
-                    <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) CPA</td><td id="t-cpa-p">—</td><td id="t-cpa-b">—</td><td id="t-cpa-o">—</td></tr>
-                    <tr class="table-strong table-divider">
-                        <td>
-                            <div class="table-group-heading">
-                                <span>Taxas sobre venda</span>
-                                <button type="button" class="table-toggle" data-group="fees" aria-expanded="false" onclick="toggleCalcGroup('fees', this)">Mostrar detalhes</button>
-                            </div>
-                        </td>
-                        <td id="t-fees-p">—</td><td id="t-fees-b">—</td><td id="t-fees-o">—</td>
-                    </tr>
-                    <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Comissão TikTok Shop (<span id="c2-tiktok-label">5%</span>)</td><td id="t-tiktok-p">—</td><td id="t-tiktok-b">—</td><td id="t-tiktok-o">—</td></tr>
-                    <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Taxa de pagamento (<span id="c2-payment-label">3%</span>)</td><td id="t-payment-p">—</td><td id="t-payment-b">—</td><td id="t-payment-o">—</td></tr>
-                    <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Comissão de afiliado (<span id="c2-affiliate-label">12%</span>)</td><td id="t-aff-p">—</td><td id="t-aff-b">—</td><td id="t-aff-o">—</td></tr>
-                    <tr class="table-strong table-divider">
-                        <td>Lucro líquido dos produtos</td>
-                        <td id="t-product-profit-p">—</td><td id="t-product-profit-b">—</td><td id="t-product-profit-o">—</td>
-                    </tr>
-                    <tr class="table-strong table-result"><td>Resultado do mês</td><td id="t-r-p">—</td><td id="t-r-b">—</td><td id="t-r-o">—</td></tr>
-                </table>
+                <div class="table-wrapper">
+                    <table style="margin-top: 28px; font-size: 13px;">
+                        <tr><th></th><th>Pessimista</th><th>Base</th><th>Otimista</th></tr>
+                        <tr><td class="caption">Vendas simuladas</td><td id="t-v-p">—</td><td id="t-v-b">—</td><td id="t-v-o">—</td></tr>
+                        <tr><td class="caption">Preço testado</td><td id="t-price-p">—</td><td id="t-price-b">—</td><td id="t-price-o">—</td></tr>
+                        <tr class="table-strong">
+                            <td>
+                                <span>Faturamento bruto</span>
+                            </td>
+                            <td id="t-fat-p">—</td><td id="t-fat-b">—</td><td id="t-fat-o">—</td>
+                        </tr>
+                        <tr class="table-strong table-divider">
+                            <td>
+                                <div class="table-group-heading">
+                                    <span>Custos diretos</span>
+                                    <button type="button" class="table-toggle" data-group="direct" aria-expanded="false" onclick="toggleCalcGroup('direct', this)">Mostrar detalhes</button>
+                                </div>
+                            </td>
+                            <td id="t-direct-p">—</td><td id="t-direct-b">—</td><td id="t-direct-o">—</td>
+                        </tr>
+                        <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Custo dos produtos</td><td id="t-cp-p">—</td><td id="t-cp-b">—</td><td id="t-cp-o">—</td></tr>
+                        <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Embalagem (<span id="c2-pack-label">R$ 2,00</span>/un)</td><td id="t-emb-p">—</td><td id="t-emb-b">—</td><td id="t-emb-o">—</td></tr>
+                        <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) Frete</td><td id="t-freight-p">—</td><td id="t-freight-b">—</td><td id="t-freight-o">—</td></tr>
+                        <tr data-calc-group="direct" class="calc-row-hidden"><td class="caption">(-) CPA</td><td id="t-cpa-p">—</td><td id="t-cpa-b">—</td><td id="t-cpa-o">—</td></tr>
+                        <tr class="table-strong table-divider">
+                            <td>
+                                <div class="table-group-heading">
+                                    <span>Taxas sobre venda</span>
+                                    <button type="button" class="table-toggle" data-group="fees" aria-expanded="false" onclick="toggleCalcGroup('fees', this)">Mostrar detalhes</button>
+                                </div>
+                            </td>
+                            <td id="t-fees-p">—</td><td id="t-fees-b">—</td><td id="t-fees-o">—</td>
+                        </tr>
+                        <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Comissão TikTok Shop (<span id="c2-tiktok-label">5%</span>)</td><td id="t-tiktok-p">—</td><td id="t-tiktok-b">—</td><td id="t-tiktok-o">—</td></tr>
+                        <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Taxa de pagamento (<span id="c2-payment-label">3%</span>)</td><td id="t-payment-p">—</td><td id="t-payment-b">—</td><td id="t-payment-o">—</td></tr>
+                        <tr data-calc-group="fees" class="calc-row-hidden"><td class="caption">(-) Comissão de afiliado (<span id="c2-affiliate-label">12%</span>)</td><td id="t-aff-p">—</td><td id="t-aff-b">—</td><td id="t-aff-o">—</td></tr>
+                        <tr class="table-strong table-divider">
+                            <td>Lucro líquido dos produtos</td>
+                            <td id="t-product-profit-p">—</td><td id="t-product-profit-b">—</td><td id="t-product-profit-o">—</td>
+                        </tr>
+                        <tr class="table-strong table-result"><td>Resultado do mês</td><td id="t-r-p">—</td><td id="t-r-b">—</td><td id="t-r-o">—</td></tr>
+                    </table>
+                </div>
 
                 <div class="alert" style="margin-top: 18px;">
                     <p style="margin: 0;">Mês 1 não é mês de conforto. É mês de validação, leitura de CPA e decisão sobre o que merece capital de escala.</p>
@@ -494,14 +504,16 @@
                 <div class="card">
                     <span class="badge badge-teal">Base obrigatória</span>
                     <h3>Quanto precisa para destravar o projeto</h3>
-                    <table>
-                        <tr><td>Parcela restante da implantação</td><td>R$ 3.800,00</td></tr>
-                        <tr><td>Impressora térmica (entrada)</td><td>R$ 440,00</td></tr>
-                        <tr><td>Embalagens lote 1</td><td>~ R$ 150,00</td></tr>
-                        <tr><td>Contador / abertura</td><td>~ R$ 200,00</td></tr>
-                        <tr><td>Tráfego mínimo para validação</td><td>~ R$ 1.000,00</td></tr>
-                        <tr class="table-strong table-result"><td>Base para começar</td><td>R$ 5.590,00</td></tr>
-                    </table>
+                    <div class="table-wrapper">
+                        <table>
+                            <tr><td>Parcela restante da implantação</td><td>R$ 3.800,00</td></tr>
+                            <tr><td>Impressora térmica (entrada)</td><td>R$ 440,00</td></tr>
+                            <tr><td>Embalagens lote 1</td><td>~ R$ 150,00</td></tr>
+                            <tr><td>Contador / abertura</td><td>~ R$ 200,00</td></tr>
+                            <tr><td>Tráfego mínimo para validação</td><td>~ R$ 1.000,00</td></tr>
+                            <tr class="table-strong table-result"><td>Base para começar</td><td>R$ 5.590,00</td></tr>
+                        </table>
+                    </div>
                     <p class="caption" style="margin-top: 14px;">Projeto total contratado: R$ 7.400. Para a decisão de entrada, o que pesa aqui é o saldo da implantação somado à estrutura mínima de validação.</p>
                 </div>
 
@@ -509,11 +521,13 @@
                     <span class="badge badge-teal">Caixa para produto</span>
                     <h3>Quanto sobra para estoque inicial</h3>
                     <p class="caption">Depois da base obrigatória, o ponto central vira quantas caixas master fazem sentido no início. É aqui que o caixa do Igor define o go ou no-go.</p>
-                    <table>
-                        <tr><td>Entrada enxuta</td><td>1–2 caixas leves</td><td>~ R$ 1.000 a R$ 2.000</td></tr>
-                        <tr><td>Mix equilibrado</td><td>3–5 caixas variadas</td><td>~ R$ 3.000 a R$ 5.000</td></tr>
-                        <tr><td>Operação mais forte</td><td>Mix amplo + itens premium</td><td>R$ 6.000+</td></tr>
-                    </table>
+                    <div class="table-wrapper">
+                        <table>
+                            <tr><td>Entrada enxuta</td><td>1–2 caixas leves</td><td>~ R$ 1.000 a R$ 2.000</td></tr>
+                            <tr><td>Mix equilibrado</td><td>3–5 caixas variadas</td><td>~ R$ 3.000 a R$ 5.000</td></tr>
+                            <tr><td>Operação mais forte</td><td>Mix amplo + itens premium</td><td>R$ 6.000+</td></tr>
+                        </table>
+                    </div>
                     <p class="caption" style="margin-top: 14px;">Smartwatch e microfone puxam capital para cima porque exigem caixas master grandes. Produtos leves ajudam a começar sem travar tanto caixa.</p>
                 </div>
             </div>

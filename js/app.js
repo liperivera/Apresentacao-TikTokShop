@@ -310,13 +310,20 @@ sections.forEach((section) => observer.observe(section));
 navItems.forEach((item) => {
     item.addEventListener('click', function () {
         const href = this.getAttribute('data-href');
+        const isMobileNav = window.innerWidth < 768;
+
         if (href) {
+            if (isMobileNav) closeMobileMenu();
             window.location.href = href;
             return;
         }
 
         const target = this.getAttribute('data-target');
         if (target) scrollToSection(target);
+
+        if (isMobileNav) {
+            closeMobileMenu();
+        }
     });
 });
 
@@ -324,13 +331,25 @@ function scrollToSection(id) {
     const el = document.getElementById(id);
     if (!el) return;
 
-    const isMobileNav = window.innerWidth <= 960;
-    const offset = isMobileNav ? 76 : 16;
+    const isMobileNav = window.innerWidth < 768;
+    const offset = isMobileNav ? 72 : 16;
 
     window.scrollTo({
         top: el.offsetTop - offset,
         behavior: 'smooth'
     });
+}
+
+function closeMobileMenu() {
+    document.querySelector('.sidebar')?.classList.remove('mobile-open');
+    document.querySelector('.mobile-overlay')?.classList.remove('visible');
+    document.body.classList.remove('menu-open');
+}
+
+function toggleMobileMenu() {
+    document.querySelector('.sidebar')?.classList.toggle('mobile-open');
+    document.querySelector('.mobile-overlay')?.classList.toggle('visible');
+    document.body.classList.toggle('menu-open');
 }
 
 function formatCurrency(value) {
@@ -804,5 +823,11 @@ document.addEventListener('DOMContentLoaded', () => {
         const button = event.target.closest('.featured-product-button');
         if (!button) return;
         loadFeaturedProductIntoCalculator(button.dataset.productId);
+    });
+
+    window.addEventListener('resize', () => {
+        if (window.innerWidth >= 768) {
+            closeMobileMenu();
+        }
     });
 });
